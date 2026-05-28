@@ -22,8 +22,6 @@ Currently sharpening my skills and building real-world projects.
 | 🛒 E-Commerce App | Full stack shopping app (MERN) | Coming Soon |
 | ✅ Task Manager | Real-time task app with JWT auth | Coming Soon |
 
-## 📊 GitHub Stats
-![Faiz's GitHub Stats](https://github-readme-stats.vercel.app/api?username=faiz0125&show_icons=true&theme=tokyonight)
 
 ## 📫 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/md-faiz-khan-a16939220)
